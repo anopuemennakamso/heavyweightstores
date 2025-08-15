@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Heavyweight Stores - About Us</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  
+  <style>
+    /* Custom Styles - Matching Other Pages */
+    .about-hero {
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://i.pinimg.com/736x/17/7d/05/177d05697e8fc69f0ac25ee071acee59.jpg');
+      background-size: cover;
+      background-position: center;
+      min-height: 40vh;
+      color: white;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      padding: 80px 0;
+      margin-bottom: 40px;
+    }
+    .feature-icon {
+      font-size: 2.5rem;
+      color: #0d6efd;
+      margin-bottom: 1rem;
+    }
+    .simulation-notice {
+      background-color: #fff8e1;
+      border-left: 5px solid #ffc107;
+      padding: 20px;
+      margin: 30px 0;
+    }
+    .feature-card {
+      transition: transform 0.3s, box-shadow 0.3s;
+      height: 100%;
+      padding: 20px;
+      border-radius: 8px;
+      border: none;
+    }
+    .feature-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+    .dev-image {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+    .accordion-button:not(.collapsed) {
+      background-color: rgba(13, 110, 253, 0.1);
+      color: #0d6efd;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <i class="fas fa-laptop me-2"></i>Heavyweight Stores
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="about.html">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="products.html">Products</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="cart.html">
+              <i class="fas fa-shopping-cart"></i> Cart
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="about-hero">
+    <div class="container">
+      <h1 class="display-4 fw-bold mb-3">About Heavyweight Stores</h1>
+      <p class="lead">Your online shopping experience</p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-10 mx-auto">
+          
+          <div class="row align-items-center mb-5">
+            <div class="col-md-6">
+              <h2 class="mb-4">Our Purpose</h2>
+              <p>
+                
+              </p>
+
+            </div>
+            <div class="col-md-6">
+              <img src="https://i.pinimg.com/736x/8d/2a/52/8d2a52dee1c3b65719558ed3b2287c73.jpg" 
+                   alt="E-commerce concept" 
+                   class="img-fluid rounded shadow">
+            </div>
+          </div>
+
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white py-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <h5>Heavyweight Stores</h5>
+          <p>Your go-to store for all boxing equipment.</p>
+        </div>
+        <div class="col-md-4">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html" class="text-white">Home</a></li>
+            <li><a href="products.html" class="text-white">Products</a></li>
+            <li><a href="about.html" class="text-white">About Us</a></li>
+            <li><a href="cart.html" class="text-white">Cart</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5>Contact</h5>
+          <ul class="list-unstyled">
+            <li><i class="fas fa-envelope me-2"></i> contact@heavyweightstores.com</li>
+            <li><i class="fas fa-phone me-2"></i> (123) 456-7890</li>
+          </ul>
+        </div>
+      </div>
+      <div class="row mt-3">
+        
+        </div>
+      </div>
+      <hr />
+      <div class="text-center">
+        <p class="mb-0">&copy; 2025 Heavyweight Stores. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
